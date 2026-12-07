@@ -5,10 +5,12 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
+  base: mode ==="production"?"/
+      /green-leaf-ai-12"/",
   server: {
     host: "::",
     port: 8080,
-    base:"/green-leaf-ai-12/",
+   
     hmr: {
       overlay: false,
     },
