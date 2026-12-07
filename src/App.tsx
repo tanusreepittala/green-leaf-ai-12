@@ -22,7 +22,7 @@ const App = () => (
     <TooltipProvider>
       <Toaster />
       <Sonner />
-      <BrowserRouter>
+      <BrowserRouter basename="/green-leaf-ai-12">
         <Routes>
           <Route path="/" element={<Welcome />} />
           <Route path="/language" element={<LanguageSelect />} />
